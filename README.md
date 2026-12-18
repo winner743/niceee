@@ -1,2 +1,3 @@
-# niceee
-Website deployed via GitHub Pages
+# Niceee
+
+Hosted on GitHub Pages.
